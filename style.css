@@ -1,0 +1,127 @@
+/* Configurações Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background-color: #0f172a; /* Fundo escuro bonito */
+    color: #f1f5f9;
+    line-height: 1.6;
+}
+
+#bits-canvas {
+    position: fixed;
+    top: 0; left: 0;
+    z-index: -1;
+    opacity: 0.2;
+}
+
+/* Header com Flexbox */
+header {
+    background: rgba(15, 23, 42, 0.9);
+    padding: 1.5rem 10%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 500;
+}
+
+/* Seção Sobre com Flexbox */
+#sobre {
+    padding: 120px 10% 60px;
+    display: flex;
+    justify-content: center;
+}
+
+.container-sobre {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    max-width: 900px;
+}
+
+.sobre-foto img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 4px solid #00d2ff;
+    object-fit: cover;
+}
+
+/* Seção Projetos com Grid */
+#projetos {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+#lista-projetos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    padding: 25px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    border-color: #00d2ff;
+}
+
+/* Rodapé Centralizado */
+footer {
+    padding: 60px 10%;
+    text-align: center;
+    background: #080d1a;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+}
+
+.social-links a {
+    color: #fff;
+    font-size: 1.8rem;
+    transition: 0.3s;
+}
+
+.social-links a:hover { color: #00d2ff; }
+
+/* Responsividade Básica */
+@media (max-width: 768px) {
+    .container-sobre {
+        flex-direction: column;
+        text-align: center;
+    }
+    nav ul { display: none; }
+}
