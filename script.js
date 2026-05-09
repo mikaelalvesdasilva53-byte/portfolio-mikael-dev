@@ -3,17 +3,17 @@ const meusProjetos = [
     {
         nome: "E-commerce Tech",
         descricao: "Loja virtual desenvolvida com foco em acessibilidade.",
-        link: "https://github.com/jvcoutinhoa/PORTFOLIO-JVC"
+        link: "https://github.com/mikaelalvesdasilva53-byte"
     },
     {
         nome: "Portfólio Profissional",
         descricao: "Este projeto atual, construído como MVP para a faculdade.",
-        link: "#"
+        link: "https://uespi.br/uapi/"
     },
     {
         nome: "Análise de Dados",
         descricao: "Sistema corporativo para visualização de métricas.",
-        link: "#"
+        link: "https://gemini.google.com/app?hl=pt-BR"
     }
 ];
 
